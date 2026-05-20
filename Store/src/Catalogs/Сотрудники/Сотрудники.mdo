@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bc1dc717-ad7f-42fd-b635-7eb06b6b1bd9">
+  <producedTypes>
+    <objectType typeId="dd1e6a48-40bd-4f17-9a46-63d306e44092" valueTypeId="abb1a166-6e38-4bf8-8e52-7b46b29b82fc"/>
+    <refType typeId="f9eb84a7-75bf-4fb9-b973-fc8ff6d76295" valueTypeId="f373a662-4c6b-4f9c-b666-3c49fe3cbe4e"/>
+    <selectionType typeId="15686986-8f6a-4a76-af93-2c4cb3285298" valueTypeId="e9479a59-56a8-4e73-aec2-d8714d29040b"/>
+    <listType typeId="92ce25b2-a54f-439e-a1a3-93f12af6c4a0" valueTypeId="7cb53897-340a-44f6-af45-9b67259123cf"/>
+    <managerType typeId="b84491ee-d386-4a6d-9919-60eec535b288" valueTypeId="c13ec1cc-f149-4bad-8376-d56c0e0d4192"/>
+  </producedTypes>
+  <name>Сотрудники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Сотрудники.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Сотрудники.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
